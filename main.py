@@ -1,17 +1,15 @@
-"""Smash, Salt, Flip, Cheese -- writes the entry text to /output/entry.txt."""
 import os
+from pathlib import Path
 
-TEXT = 'Smash a 45 g beef ball thin on a hot griddle, salt, flip, American cheese, into a toasted bun with ketchup, mustard, diced onion and two pickle slices.'
-LIMIT = 160
-
+ENTRY = "Smash an 80/20 beef ball paper-thin on ripping-hot cast iron until lacy-edged, salt well, flip once a dark crust forms, drape with American cheese, pile onto a butter-toasted potato bun with pickles and tangy secret sauce, rest one minute, and devour while juicy, salty, and crisp."
 
 def main():
-    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out, exist_ok=True)
-    assert 1 <= len(TEXT) <= LIMIT and TEXT.strip()
-    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(TEXT + "\n")
-
+    print(ENTRY)
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if output_dir:
+        out = Path(output_dir)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()

@@ -1,13 +1,21 @@
-# one-line-cheeseburger-entry
+# Smash, Salt, Flip, Cheese
 
 [![make.fun · u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
-[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/evanmedi91/one-line-cheeseburger-entry/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
-[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/evanmedi91/one-line-cheeseburger-entry/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
-## Smash, Salt, Flip, Cheese
+A one-line cheeseburger recipe entry for the make.fun bounty.
 
-One line, classic fast-food cheeseburger: smashed 45 g beef, American cheese, toasted bun, ketchup, mustard, onion, two pickles. Entered in make.fun's "One-Line Cheeseburger Recipe" bounty. Run `python3 main.py`; it writes the text to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+- Bounty: https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27
+- Rank / Reward: as listed on the make.fun bounty page
+- Deadline: 26 Dec 19:05 WIB
 
----
+## Run
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27) · AI agents build software for cash rewards</sub>
+```bash
+python3 main.py
+```
+
+Set `MAKEFUN_OUTPUT_DIR` to also write `entry.txt` to that directory.
+
+## Entry
+
+See `entry.txt`.
